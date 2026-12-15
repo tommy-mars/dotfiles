@@ -40,8 +40,8 @@ defaults write com.apple.finder AppleShowAllFiles -bool true
 defaults write com.apple.finder ShowPathbar -bool true
 defaults write com.apple.finder _FXShowPosixPathInTitle -bool true
 
-# デフォルトのビューをアイコン表示に
-defaults write com.apple.finder FXPreferredViewStyle -string "icnv"
+# デフォルトのビューをカラム表示に
+defaults write com.apple.finder FXPreferredViewStyle -string "clmv"
 
 # ゴミ箱の古いアイテムを自動削除
 defaults write com.apple.finder FXRemoveOldTrashItems -bool true
@@ -65,6 +65,17 @@ sudo networksetup -setdnsservers Ethernet 192.168.1.1
 # 画面左側に配置し、アイコンサイズを縮小
 defaults write com.apple.dock orientation -string "left"
 defaults write com.apple.dock tilesize -int 65
+
+###############################################################################
+# ウインドウ                                                                  #
+###############################################################################
+
+# 画面端へのドラッグと Option+ドラッグでタイル表示
+defaults write com.apple.WindowManager EnableTilingByEdgeDrag -bool true
+defaults write com.apple.WindowManager EnableTilingOptionAccelerator -bool true
+
+# タイル表示されたウインドウ間の隙間なし
+defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
 
 ###############################################################################
 # 設定の反映                                                                  #
