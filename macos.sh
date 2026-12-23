@@ -78,6 +78,13 @@ defaults write com.apple.WindowManager EnableTilingOptionAccelerator -bool true
 defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
 
 ###############################################################################
+# Spotlight                                                                   #
+###############################################################################
+
+# Spotlight のインデックス作成を無効化
+sudo mdutil -a -i off
+
+###############################################################################
 # 設定の反映                                                                  #
 ###############################################################################
 
