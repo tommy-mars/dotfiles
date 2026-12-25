@@ -86,6 +86,13 @@ defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
 sudo mdutil -a -i off
 
 ###############################################################################
+# Safari                                                                      #
+###############################################################################
+
+# Multi-Process Back/Forward Cache を有効化（戻る・進むを高速化）
+defaults write com.apple.Safari WebKitExperimentalMultiProcessBackForwardCacheEnabled -bool true
+
+###############################################################################
 # 設定の反映                                                                  #
 ###############################################################################
 
