@@ -56,7 +56,8 @@ defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
 
 # Ethernet を固定IP化(NixOS機のPrometheusから安定してスクレイピングするため)
 sudo networksetup -setmanual Ethernet 192.168.1.5 255.255.255.0 192.168.1.1
-sudo networksetup -setdnsservers Ethernet 192.168.1.1
+# DNS は Cloudflare（ルーターの DNS より速い）
+sudo networksetup -setdnsservers Ethernet 1.1.1.1 1.0.0.1
 
 ###############################################################################
 # Dock                                                                        #
